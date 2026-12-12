@@ -1,9 +1,9 @@
 <p align="center">
-  <img src="assets/banner.svg?v=1" width="100%" alt="Weft. One plan for work, study and training that rearranges itself. Team project with a fellow student, running on Azure." />
+  <img src="assets/banner.svg?v=2" width="100%" alt="Weft. One plan for work, study and training that rearranges itself. Team project with a fellow student, running on Azure." />
 </p>
 
 <p align="center">
-  <a href="https://weft.azurewebsites.net"><img src="assets/btn-site.svg?v=1" height="44" alt="Website: weft.azurewebsites.net" /></a>
+  <a href="https://weft.azurewebsites.net"><img src="assets/btn-site.svg?v=2" height="44" alt="Website: weft.azurewebsites.net" /></a>
 </p>
 
 > This repository shows the project. The source code is not public.
