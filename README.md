@@ -1,14 +1,10 @@
-<div align="center">
+<p align="center">
+  <img src="assets/banner.svg?v=1" width="100%" alt="Weft. One plan for work, study and training that rearranges itself. Team project with a fellow student, running on Azure." />
+</p>
 
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=180&color=0:111111,100:6D5BD0&text=Weft&fontAlign=50&fontAlignY=36&fontColor=FFFFFF&fontSize=60&desc=One%20plan%20for%20work%2C%20study%20and%20training&descAlign=50&descAlignY=60&descSize=18" alt="Weft banner" width="100%" />
-
-  <a href="https://weft.azurewebsites.net">
-    <img src="https://img.shields.io/badge/Website-weft.azurewebsites.net-6D5BD0?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website" />
-  </a>
-  <img src="https://img.shields.io/badge/Team%20project-with%20a%20fellow%20student-111111?style=for-the-badge" alt="Team project" />
-  <img src="https://img.shields.io/badge/Status-in%20development-E5A000?style=for-the-badge" alt="In development" />
-
-</div>
+<p align="center">
+  <a href="https://weft.azurewebsites.net"><img src="assets/btn-site.svg?v=1" height="44" alt="Website: weft.azurewebsites.net" /></a>
+</p>
 
 > This repository shows the project. The source code is not public.
 
@@ -41,14 +37,14 @@ I built the platform on Azure: a **.NET 8** API, **Azure SQL** through managed i
 ## Stack
 
 <p>
-  <img src="https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=dotnet&logoColor=white" alt="C#" />
-  <img src="https://img.shields.io/badge/.NET%208-512BD4?style=flat-square&logo=dotnet&logoColor=white" alt=".NET 8" />
-  <img src="https://img.shields.io/badge/Azure%20App%20Service-0078D4?style=flat-square" alt="Azure App Service" />
-  <img src="https://img.shields.io/badge/Azure%20SQL-0078D4?style=flat-square" alt="Azure SQL" />
-  <img src="https://img.shields.io/badge/Entra%20ID-0078D4?style=flat-square" alt="Entra ID" />
-  <img src="https://img.shields.io/badge/Bicep-0078D4?style=flat-square" alt="Bicep" />
-  <img src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white" alt="GitHub Actions" />
-  <img src="https://img.shields.io/badge/React%20Native-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React Native" />
+  <img src="https://img.shields.io/badge/C%23-1d2027?style=flat-square&logo=dotnet&logoColor=white" alt="C#" />
+  <img src="https://img.shields.io/badge/.NET%208-1d2027?style=flat-square&logo=dotnet&logoColor=white" alt=".NET 8" />
+  <img src="https://img.shields.io/badge/Azure%20App%20Service-1d2027?style=flat-square" alt="Azure App Service" />
+  <img src="https://img.shields.io/badge/Azure%20SQL-1d2027?style=flat-square" alt="Azure SQL" />
+  <img src="https://img.shields.io/badge/Entra%20ID-1d2027?style=flat-square" alt="Entra ID" />
+  <img src="https://img.shields.io/badge/Bicep-1d2027?style=flat-square" alt="Bicep" />
+  <img src="https://img.shields.io/badge/GitHub%20Actions-1d2027?style=flat-square&logo=githubactions&logoColor=white" alt="GitHub Actions" />
+  <img src="https://img.shields.io/badge/React%20Native-1d2027?style=flat-square&logo=react&logoColor=61DAFB" alt="React Native" />
 </p>
 
 ---
